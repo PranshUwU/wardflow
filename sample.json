@@ -1,0 +1,13 @@
+{
+  "window": {"start": "2026-01-12T08:00:00Z", "end": "2026-01-12T16:00:00Z"},
+  "staffed_beds": {"Observation": 2, "Step-down": 2},
+  "stays": [
+    {"encounter": "DEMO-01", "ward": "Observation", "in": "2026-01-12T06:30:00Z", "out": "2026-01-12T11:00:00Z"},
+    {"encounter": "DEMO-01", "ward": "Step-down", "in": "2026-01-12T11:00:00Z", "out": "2026-01-12T15:30:00Z"},
+    {"encounter": "DEMO-02", "ward": "Observation", "in": "2026-01-12T08:00:00Z", "out": "2026-01-12T16:00:00Z"},
+    {"encounter": "DEMO-03", "ward": "Observation", "in": "2026-01-12T09:00:00Z", "out": "2026-01-12T12:00:00Z"},
+    {"encounter": "DEMO-04", "ward": "Observation", "in": "2026-01-12T09:30:00Z", "out": "2026-01-12T10:30:00Z"},
+    {"encounter": "DEMO-05", "ward": "Step-down", "in": "2026-01-12T07:00:00Z", "out": null},
+    {"encounter": "DEMO-06", "ward": "Step-down", "in": "2026-01-12T12:30:00Z", "out": "2026-01-12T14:00:00Z"}
+  ]
+}
