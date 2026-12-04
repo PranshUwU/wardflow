@@ -39,4 +39,14 @@ Sorting dominates runtime at O(n log n) for n stays. The example assumes fixed s
 
 ## Verification
 
+### Query a published shift with SQLite
+
+Run `python census_store.py census.db import sample.json`, then
+`python census_store.py census.db lookup Observation 2026-01-12T09:30:00Z`.
+The lookup returns four occupied beds and two staffed beds. It uses the index
+on ward and interval start. Intervals include the start and exclude the end.
+Importing the same reporting window replaces its rows in one transaction.
+An overlapping window for the same ward is rejected. A query outside coverage
+returns JSON null.
+
 The test suite checks the hand-calculated totals, same-time transfers, overlapping stays, open stays, timezone normalization, empty wards, exact reporting boundaries, invalid inputs, and HTML escaping.
